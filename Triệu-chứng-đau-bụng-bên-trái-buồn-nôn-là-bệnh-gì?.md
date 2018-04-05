@@ -20,4 +20,5 @@ Thực hiện chế độ ăn uống khoa học, ăn chín uống sôi, không �
 Thường xuyên tập thể dục nhằm tăng cường sức khỏe cho cơ thể, không ngủ quá muộn, không ăn xong lên nằm.
 Luôn để tinh thần được thoải mái, thư giãn, nghỉ ngơi sau nhiều giờ làm việc.
 Nếu có dấu hiệu [đau bụng bên trái và tiêu chảy](https://tunguyen.hatenablog.com/entry/2018/04/05/184454) thì bạn phải đến ngay cơ sở y tế để chữa trị kịp thời nhé. Đừng chủ quan với chứng bệnh đau bụng bên trái này , tránh tình trạng bệnh nặng hơn và hậu quả khó lường nhé!
+
 Nguồn: [http://suckhoedinhduong.net/dau-bung-ben-trai.html](http://suckhoedinhduong.net/dau-bung-ben-trai.html)
