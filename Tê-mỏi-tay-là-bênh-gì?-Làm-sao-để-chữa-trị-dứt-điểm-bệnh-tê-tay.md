@@ -22,6 +22,7 @@ Chèn ép dây thần kinh giữa ống cổ tay cũng có thể là nguồn că
 Gần đây, nhiều nghiên cứu chỉ ra tê tay còn có thể là dấu hiệu của một bệnh miễn dịch, chứng thiếu vitamin nhóm B, do thuốc điều trị cao huyết áp, kháng sinh…
 Tê tay là triệu chứng của rất nhiều căn bệnh nguy hiểm ảnh hưởng nghiêm trọng đến sức khỏe mà bạn không ngờ tới. Do đó, khi có triệu chứng tê tay kèm theo các dấu hiệu bất thường khác, người bệnh phải nhanh chóng thăm khám tại các cơ sở y tế để được chẩn đoán và chữa trị kịp thời.
 Một số biện pháp đơn giản mà chúng ta có thể áp dụng khi có triệu chứng tê bàn tay là hạn chế tiếp xúc với nước lạnh, giữ tay luôn ấm áp, khô ráo; không hút thuốc và uống rượu; tập thể dục thường xuyên…
+
 [Tê bàn tay là bệnh gì](https://medium.com/@hoamaimuaxuan123456/te-moi-tay-la-benh-gi-cach-chua-tri-nhu-the-nao-c0355adbfb0a)? Trên đây là những căn bệnh liên quan đến triệu chứng tê tay, nếu bạn đang trogn tình trạng tê tay dài ngày thì biện pháp tốt nhất là đến cơ sở y tế đế khám và điều trị. Hãy chia sẻ để mọi người cùng tham khảo và hiểu rõ về bệnh tê tay từ đó có những biện pháp phòng tránh hiệu quả.
 
 Nguồn: [http://suckhoedinhduong.net/te-tay-la-benh-gi.html](http://suckhoedinhduong.net/te-tay-la-benh-gi.html)
