@@ -13,6 +13,6 @@ Bên cạnh các bài thuốc đơn giản, không tốn kém, hữu ích, dễ 
 
 Chỉ cần nắm vững kiến thức và thực hiện đúng cách làm của các bài thuốc dân gian trên, bạn đã nắm trong tay những bài thuốc thần dược, Khi bị đau bụng dưới sẽ không còn là nỗi lo lắng, ảnh hưởng đến sức khỏe, công việc sinh hoạt và sức khỏe của nhiều người đặc biệt là những bạn nữ phải chịu đựng những cơn đau bụng trong nhiều ngày kinh nguyệt
 
-Đau bụng dưới rốn ở phụ nữ rất hay xảy ra, tuy nhiền các bạn nữ cần theo dõi và điều trị bệnh sớm để tránh tình trạng mắc những bệnh lý không mong muốn.
+[Đau bụng dưới rốn ở phụ nữ](https://www.behance.net/gallery/64145809/Dau-bng-dui-rn-gia-n-la-bnh-gi) rất hay xảy ra, tuy nhiền các bạn nữ cần theo dõi và điều trị bệnh sớm để tránh tình trạng mắc những bệnh lý không mong muốn.
 
 Nguồn: [http://suckhoedinhduong.net/dau-bung-duoi-ron-o-phu-nu-la-benh-gi.html](http://suckhoedinhduong.net/dau-bung-duoi-ron-o-phu-nu-la-benh-gi.html)
