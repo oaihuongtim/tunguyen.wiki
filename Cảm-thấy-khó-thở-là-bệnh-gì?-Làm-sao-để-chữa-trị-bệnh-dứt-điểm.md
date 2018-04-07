@@ -1,5 +1,7 @@
 Rất nhiều người có chung một lo lắng thắc mắc trong thời gian gần đây đó là **[cảm thấy khó thở là bệnh gì](https://medium.com/@hoamaimuaxuan123456/bi-kho-tho-la-benh-gi-nguyen-nhan-va-cach-dieu-tri-benh-nhu-the-nao-6f88c02c8fc6)**? Tại sao lại xuất hiện triệu chứng đó. Có cách nào để chữa trị dứt điểm không? Để hiểu rõ, các bạn hãy theo dõi ngay  bài viết này để nắm rõ kiến thức về bệnh cũng như cách chữa trị bệnh hiệu quả.
+
 ![](http://suckhoedinhduong.net/wp-content/uploads/2018/04/kho-tho-la-benh-gi-11.jpg)
+
 Nói đến khó thở là mọi người nghĩ ngay đến bệnh của đường hô hấp, nhưng không ít trường hợp bệnh cảnh lại xảy ra ở một cơ quan khác trong cơ thể.
 Một số nguyên nhân
 Bệnh đường hô hấp gây khó thở gặp nhiều nhất là hen phế quản (viêm phế quản thể hen, hen suyễn).
@@ -18,6 +20,6 @@ Khi khó thở nên làm gì?
 Khó thở có thể là cấp tính, có thể là mạn tính. Trong các trường hợp cấp tính như dị vật đường thở, hen suyễn cấp tính, đợt cấp bệnh phổi tắc nghẽn mạn tính, tràn khí màng phổi… cần nhanh chóng đưa người bệnh đến cơ sở y tế gần nhất để cấp cứu, nếu chần chừ có thể gây nguy hiểm cho tính mạng người bệnh. Nếu khó thở nhẹ, xảy ra từ từ thì cần đưa người bệnh đến khám ở các cơ sở y tế càng sớm càng tốt, đặc biệt là các cơ sở y tế chuyên khoa (chuyên khoa tim mạch, hô hấp, tai mũi họng…). Sau khi khám bệnh, người bệnh nên thực hiện theo đơn thuốc của bác sĩ và các tư vấn kèm theo.
 Không nên tự mua thuốc để điều trị, bất luận là thuốc Tây y hay thuốc Đông y hoặc thuốc Nam bởi vì làm như vậy không những bệnh không khỏi mà đôi khi còn làm bệnh nặng thêm, hoặc nguy hiểm thêm, chưa nói đến tốn kém về mặt kinh tế. Cần đi khám bệnh định kỳ theo lời dặn của bác sĩ để được kiểm soát và khống chế bệnh tốt hơn
 
-Xem ngay Khó thở là dấu hiệu bệnh gì để biết rõ hơn về bệnh khó thở. Đặc biệt nếu trong tình trạng bệnh kéo dài thì bạn hãy đến cơ sở y tế để khám chữa bệnh nhanh chóng dứt điểm nhé!
+Xem ngay [Khó thở là dấu hiệu bệnh gì](https://hoacomay.quora.com/Kh%C3%B3-th%E1%BB%9F-l%C3%A0-hi%E1%BB%87n-t%C6%B0%E1%BB%A3ng-c%E1%BB%A7a-b%E1%BB%87nh-g%C3%AC-M%C3%A1ch-b%E1%BA%A1n-nh%E1%BB%AFng-c%C3%A1ch-%C4%91i%E1%BB%81u-tr%E1%BB%8B-b%E1%BB%87nh-hi%E1%BB%87u-qu%E1%BA%A3) để biết rõ hơn về bệnh khó thở. Đặc biệt nếu trong tình trạng bệnh kéo dài thì bạn hãy đến cơ sở y tế để khám chữa bệnh nhanh chóng dứt điểm nhé!
 
 Nguồn: [http://suckhoedinhduong.net/kho-tho-la-benh-gi.html](http://suckhoedinhduong.net/kho-tho-la-benh-gi.html)
